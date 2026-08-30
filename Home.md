@@ -1,0 +1,2 @@
+# Tech Journal
+* [[SYS255]]
