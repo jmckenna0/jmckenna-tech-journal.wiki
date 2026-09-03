@@ -1,0 +1,2 @@
+* APT - Advanced Persistent Threat (Group): Threat actors (often state-sponsored) that act with a high degree of sophistication. Examples include the NSA "Equation Group" or the Russian GRU "Fancy Bear".
+* Botnet: A network of compromised computers ("zombies") that are typically used to perpetrate DDoS attacks or rented out by the controller of the botnet for other people to use 
