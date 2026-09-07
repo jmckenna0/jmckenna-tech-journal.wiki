@@ -1,3 +1,4 @@
 * APT - Advanced Persistent Threat (Group): Threat actors (often state-sponsored) that act with a high degree of sophistication. Examples include the NSA "Equation Group" or the Russian GRU "Fancy Bear".
 * Botnet: A network of compromised computers ("zombies") that are typically used to perpetrate DDoS attacks or rented out by the controller of the botnet for other people to use 
 * nmap - Network Map: A security tool used to probe a network, checking for open devices and/or ports. 
+* Shame site: A term used to describe a particular method of intimidating victims into paying ransoms, by threatening to leak personal or sensitive information about them publicly on a website. This often combines other scare tactics such as including a countdown to the time in which they will release it.
