@@ -1,0 +1,4 @@
+* Doxxing: Publishing a private individual's personally identifiable information online against their will. This information could include leaking their full name, home address, where they work, etc
+* Dark pattern: Deceptive/misleading web design meant to influence a user's behavior. An example of a dark pattern would be making the "unsubscribe" button in a small font that blends into the background of the site, whereas the "renew subscription" button is front and center in a bold color.
+* OOBE\BYPASSNRO: A way to bypass Microsoft online account setup when configuring a new Windows device and sign up with a local account instead
+* Key logger: Malicious software that surreptitiously records the keystrokes on a given device, often used to try and capture the victim's password as they type it in on a login screen
