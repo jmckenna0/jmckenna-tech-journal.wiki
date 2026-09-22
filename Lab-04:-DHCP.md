@@ -8,3 +8,6 @@ I had a surprising amount of trouble trying to disable root login over SSH. Even
 
 ## What's the difference between `/var/log/btmp` and `journalctl -u sshd`?
 While `/var/log/btmp` is a dedicated log of failed login attempts, `journalctu` is a broader log of systemmd services, specifically the `sshd` service in this case. 
+
+# Assignment: File Permissions
+
